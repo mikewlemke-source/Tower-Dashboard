@@ -21,6 +21,7 @@ Unten bei „Assets“ die Datei `Tower-Dashboard-Setup-<Version>.exe` laden und
 - Münzen pro Tag, Stones je Turnier, Fortschritt über Wochen
 - Workshop, Labs, Ultimate Weapons, Module, Karten, Relikte, Guardian, Bots, Vault – inklusive Kosten der nächsten Stufen und was bis Max fehlt
 - Turniere mit Platz und Belohnung
+- **Deutsch oder Englisch:** Schalter „DE / EN“ unten links (neben der Versionsnummer) – auch die KI-Datei folgt der Sprache
 
 ![Graphen](bilder/2-graphen.png)
 
@@ -77,9 +78,57 @@ Nein. Das Dashboard liest den Spielstand über BlueStacks auf dem PC.
 
 ---
 
-## English (short)
+## English
 
-**Tower-Dashboard** is a free Windows tool for *The Tower*. It reads your save from **BlueStacks** (read-only, never writes to the game), shows runs, labs, modules, tournaments and progress, and exports one file you can give to ChatGPT or Claude to get a step-by-step plan. Load that plan back into the dashboard and it checks off completed steps by itself. The program is in German. Download: see the link above. Found a bug? Use the **Feedback** button (bottom left) to save a marked screenshot and post it under [Issues](https://github.com/mikewlemke-source/Tower-Dashboard/issues/new).
+**Your AI plans. Your dashboard checks it off.** A free Windows program for **The Tower**: it reads your save from **BlueStacks**, shows everything clearly – and with one click creates the file from which ChatGPT or Claude writes a plan for your account. Load the plan back into the dashboard, and it checks off finished steps by itself.
+
+### ⬇️ [Download: latest version](https://github.com/mikewlemke-source/Tower-Dashboard/releases/latest)
+
+Under “Assets”, download and open `Tower-Dashboard-Setup-<version>.exe`.
+
+**Language:** The program starts in English unless Windows is set to German. Switch any time with **“DE / EN”** at the bottom left, next to the version number – the AI file follows the same language.
+
+### What it does
+
+**Plan mode – the core**
+1. **Save for AI:** one click, your whole account in one file. A short questionnaire (goal, real money, tournaments …) instead of a lot of typing.
+2. **The AI writes your plan:** give the file to ChatGPT, Claude or similar – you get a step-by-step plan for the coming weeks.
+3. **Load plan:** with every new save the dashboard checks by itself what is done ✅ and shows progress bars ⏳.
+4. New save → re-check plan → keep going. Great for newer players: no wiki digging, you always know what comes next.
+
+**Everything at a glance**
+- Every run in a graph (coins/h, cells/h, waves/h …), best values per tier, causes of death
+- Coins per day, stones per tournament, progress over weeks
+- Workshop, Labs, Ultimate Weapons, Modules, Cards, Relics, Guardian, Bots, Vault – including the cost of the next levels and what is missing to max
+- Tournaments with place and reward
+
+### How to start
+
+1. Download the setup (link above) and open it.
+2. Windows shows “Windows protected your PC” once. That is only because the setup is not signed with a paid certificate → **“More info” → “Run anyway”**.
+3. Start the program – it explains how to turn on ADB in BlueStacks. Then click **“Load save”**.
+
+Requirements: Windows PC with BlueStacks and The Tower.
+
+### Privacy and safety
+
+- **Read-only.** The dashboard fetches the save from BlueStacks and never writes anything to the game.
+- **Your data stays on your PC** – in `C:\Users\<your name>\AppData\Roaming\Tower-Dashboard\daten`.
+- **Internet only for updates:** at start the program asks GitHub once for a new version. Nothing else goes online, nothing is collected or sent.
+- **The AI file** is saved on your desktop, without player name and without account ID. Whether and to which AI you give it is up to you.
+
+### Found a bug? Please report it! 🙏
+
+The dashboard is new – every reported bug helps. The easiest way is the **Feedback** button in the program:
+
+1. Click **“Feedback”** at the bottom left.
+2. Drag a **frame around the spot** that is wrong.
+3. Write briefly what is wrong or what you expected.
+4. **“Save image”** – the picture is then on your desktop (`Tower-Dashboard-Feedback_….png`). Nothing is sent automatically.
+
+Then send me the picture here on GitHub under **[Issues → New issue](https://github.com/mikewlemke-source/Tower-Dashboard/issues/new)** (just drag the picture into the text field; needs a free GitHub account). Helpful: the version number (bottom left in the program) and what you did before.
+
+The Tower is a game by Tech Tree Games. The Tower-Dashboard is an unofficial fan tool and is not affiliated with Tech Tree Games. © 2026 mikewlemke-source – free to use; please share only via the download link above.
 
 ## Rechte
 
