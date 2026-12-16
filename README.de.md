@@ -32,7 +32,10 @@ Unten bei „Assets“ die Datei `Tower-Dashboard-Setup-<Version>.exe` laden und
 
 1. Setup laden (Link oben) und öffnen.
 2. Windows zeigt einmal „Der Computer wurde durch Windows geschützt“. Das liegt nur daran, dass die Setup nicht kostenpflichtig signiert ist → **„Weitere Informationen“ → „Trotzdem ausführen“**.
-3. **Einmal den Export im Spiel einschalten:** in The Tower **5× auf deine Player ID** tippen → **Einstellungen → Toggles → External Tools Export** → **„Manual Export“** tippen und **„Auto Export for External Tools“** einschalten. Das Spiel schreibt den Export dann alle 5 Minuten neu. (Die Menü-Namen stehen im Spiel englisch.)
+3. **Einmal den Export im Spiel einschalten:** in The Tower **Einstellungen** öffnen, **unten 5× auf deine ID** tippen → **Spieleinstellungen** öffnen → ganz unten bei **External Tools Export** den Haken bei **„Auto Export for External Tools“** setzen und **„Manual Export“** tippen. Das Spiel schreibt den Export dann alle 5 Minuten neu.
+
+   ![Spiel-Export einschalten](bilder/export-einschalten-de.png)
+
 4. Programm starten – es erklärt selbst, wie du in BlueStacks ADB einschaltest. Dann **„Spielstand laden“**.
 
 Voraussetzung: Windows-PC mit BlueStacks und The Tower (Version mit „External Tools Export“, Spiel-Update v30 vom 07.12.2026).
@@ -69,7 +72,7 @@ Hilfreich dazu: die Versionsnummer (steht unten links im Programm) und was du vo
 ## Fragen und Antworten
 
 **Das Programm meldet, dass der Spiel-Export noch nicht eingeschaltet ist. Was tun?**
-In The Tower 5× auf deine Player ID tippen → Einstellungen → Toggles → External Tools Export → „Manual Export“ tippen und „Auto Export for External Tools“ einschalten. Kurz warten, dann noch einmal „Spielstand laden“.
+In The Tower Einstellungen öffnen, unten 5× auf deine ID tippen → Spieleinstellungen → bei External Tools Export den Haken bei „Auto Export for External Tools“ setzen und „Manual Export“ tippen (Bild unter „So geht's“). Kurz warten, dann noch einmal „Spielstand laden“.
 
 **Das Dashboard zeigt ⚠ an Schritten meines KI-Plans. Was tun?**
 Auf der Seite Plan „Korrektur für die KI kopieren“ klicken, den Text bei der KI einfügen, die den Plan geschrieben hat, und den korrigierten Plan mit „Plan laden …“ laden. Die Korrektur bittet die KI, nur die genannten Zeilen zu ändern – Häkchen an den übrigen Schritten bleiben.

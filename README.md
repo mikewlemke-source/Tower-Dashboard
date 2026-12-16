@@ -34,7 +34,10 @@ Under “Assets”, download and open `Tower-Dashboard-Setup-<version>.exe`.
 
 1. Download the setup (link above) and open it.
 2. Windows shows “Windows protected your PC” once. That is only because the setup is not signed with a paid certificate → **“More info” → “Run anyway”**.
-3. **Turn on the game's export once:** in The Tower tap your **Player ID 5 times** → **Settings → Toggles → External Tools Export** → tap **“Manual Export”** and turn on **“Auto Export for External Tools”**. The game then writes the export every 5 minutes.
+3. **Turn on the game's export once:** in The Tower open **Settings**, tap your **ID at the bottom 5 times** → open **Toggles** → at **External Tools Export** tick **“Auto Export for External Tools”** and tap **“Manual Export”**. The game then writes the export every 5 minutes.
+
+   ![Turn on the game export](bilder/export-einschalten-en.png)
+
 4. Start the program – it explains how to turn on ADB in BlueStacks. Then click **“Load save”**.
 
 Requirements: Windows PC with BlueStacks and The Tower (version with “External Tools Export”, game update v30 from 7 December 2026).
@@ -69,7 +72,7 @@ Helpful: the version number (bottom left in the program) and what you did before
 ## Questions and answers
 
 **The program says the game export is not turned on yet. What now?**
-In The Tower tap your Player ID 5 times → Settings → Toggles → External Tools Export → tap “Manual Export” and turn on “Auto Export for External Tools”. Wait a moment, then click “Load save” again.
+In The Tower open Settings, tap your ID at the bottom 5 times → Toggles → at External Tools Export tick “Auto Export for External Tools” and tap “Manual Export” (picture under “How to start”). Wait a moment, then click “Load save” again.
 
 **The dashboard shows ⚠ at steps of my AI plan. What now?**
 Click “Copy correction for the AI” on the Plan page, paste the text into the AI that wrote the plan and load the corrected plan with “Load plan …”. The correction asks the AI to change only the listed lines – check marks on the other steps stay.
